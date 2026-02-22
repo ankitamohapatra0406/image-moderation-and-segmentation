@@ -1,6 +1,6 @@
 # image-moderation-and-segmentation
 # 🧠 Machine Learning
-This project uses a fine-tuned YOLOv8 model to detect unsafe objects (alcohol bottles,knives, etc.) in images.
+This project uses a fine-tuned YOLOv8 model to detect unsafe objects (alcohol bottles,knives, etc.) in images. 
  
 ⚙️ Model: YOLOv8 → detector_best.pt 
 
